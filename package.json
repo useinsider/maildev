@@ -61,7 +61,7 @@
     "wildstring": "1.0.9"
   },
   "overrides": {
-    "socket.io-adapter": "2.5.5",
+    "socket.io-adapter": "2.5.9",
     "mocha": {
       "js-yaml": "^4.3.2"
     },
